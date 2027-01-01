@@ -58,14 +58,14 @@
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/en/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/compare/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/compare/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/ko/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/compare/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/compare/"/>
@@ -363,6 +363,90 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/doenjang-jjigae/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/doenjang-jjigae/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/doenjang-jjigae/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/kitchen/cuckoo-rice-cooker/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/cuckoo-rice-cooker/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/cuckoo-rice-cooker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/cuckoo-rice-cooker/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/kitchen/cuckoo-rice-cooker/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/cuckoo-rice-cooker/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/cuckoo-rice-cooker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/cuckoo-rice-cooker/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/kitchen/kbbq-grill-pan/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/kbbq-grill-pan/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/kbbq-grill-pan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/kbbq-grill-pan/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/kitchen/kbbq-grill-pan/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/kbbq-grill-pan/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/kbbq-grill-pan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/kbbq-grill-pan/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/ingredients/toasted-sesame-oil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/toasted-sesame-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/toasted-sesame-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/toasted-sesame-oil/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/ingredients/toasted-sesame-oil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/toasted-sesame-oil/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/toasted-sesame-oil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/toasted-sesame-oil/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/ingredients/short-grain-rice/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/short-grain-rice/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/short-grain-rice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/short-grain-rice/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/ingredients/short-grain-rice/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/short-grain-rice/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/short-grain-rice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/short-grain-rice/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/compare/shin-ramyun-vs-shin-black-vs-jin-ramyun/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/recipes/kimchi-fried-rice/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/kimchi-fried-rice/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/kimchi-fried-rice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/kimchi-fried-rice/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/recipes/kimchi-fried-rice/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/kimchi-fried-rice/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/kimchi-fried-rice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/kimchi-fried-rice/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/about/</loc>
