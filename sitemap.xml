@@ -2,56 +2,56 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kitchen.infotoday.kr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/ko/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/en/ingredients/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/ko/ingredients/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/en/recipes/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/ko/recipes/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/en/kitchen/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/ko/kitchen/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/"/>
@@ -195,6 +195,90 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/guides/korean-pastes-explained/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/guides/korean-pastes-explained/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/guides/korean-pastes-explained/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/kitchen/ttukbaegi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/ttukbaegi/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/ttukbaegi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/ttukbaegi/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/kitchen/ttukbaegi/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/ttukbaegi/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/ttukbaegi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/ttukbaegi/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/kitchen/kimchi-container/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/kimchi-container/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/kimchi-container/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/kimchi-container/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/kitchen/kimchi-container/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/kitchen/kimchi-container/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/kitchen/kimchi-container/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/kitchen/kimchi-container/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/ingredients/doenjang/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/doenjang/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/doenjang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/doenjang/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/ingredients/doenjang/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/doenjang/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/doenjang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/doenjang/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/ingredients/gochugaru/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/gochugaru/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/gochugaru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/gochugaru/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/ingredients/gochugaru/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/gochugaru/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/gochugaru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/gochugaru/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/ingredients/buldak-ramyun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/buldak-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/buldak-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/buldak-ramyun/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/ingredients/buldak-ramyun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/ingredients/buldak-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/ingredients/buldak-ramyun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/ingredients/buldak-ramyun/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/en/recipes/kimchi-jjigae/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/kimchi-jjigae/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/kimchi-jjigae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/kimchi-jjigae/"/>
+  </url>
+  <url>
+    <loc>https://kitchen.infotoday.kr/ko/recipes/kimchi-jjigae/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitchen.infotoday.kr/en/recipes/kimchi-jjigae/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kitchen.infotoday.kr/ko/recipes/kimchi-jjigae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kitchen.infotoday.kr/en/recipes/kimchi-jjigae/"/>
   </url>
   <url>
     <loc>https://kitchen.infotoday.kr/about/</loc>
